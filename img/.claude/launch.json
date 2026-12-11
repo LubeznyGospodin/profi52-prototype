@@ -1,0 +1,1 @@
+{"version":"0.0.1","configurations":[{"name":"profi52","runtimeExecutable":"python3","runtimeArgs":["-m","http.server","5252","--directory","/Users/nastasyapopova/Library/Application Support/Claude/scratch-workspaces/cd5fb3fc-470a-44bb-826a-c41a43c0f54b/a353cec6-f9fa-489a-9963-51e4f3e966b7/scratch-2026-11-05-f02bda/profi52"],"port":5252}]}
